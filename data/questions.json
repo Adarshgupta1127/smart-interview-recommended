@@ -1,0 +1,57 @@
+{
+  "JavaScript": [
+    {"question": "Explain the JS event loop and how microtasks and macrotasks work.", "difficulty": "medium"},
+    {"question": "How does prototypal inheritance work? Show an example.", "difficulty": "medium"},
+    {"question": "Implement debounce and throttle functions.", "difficulty": "easy"}
+  ],
+  "TypeScript": [
+    {"question": "Explain generics in TypeScript with an example.", "difficulty": "medium"},
+    {"question": "How would you model an API response with discriminated unions?", "difficulty": "medium"}
+  ],
+  "React": [
+    {"question": "Explain reconciliation and keys in React lists.", "difficulty": "medium"},
+    {"question": "How would you optimize performance for a large list in React?", "difficulty": "medium"},
+    {"question": "Compare class components vs functional components + hooks.", "difficulty": "easy"}
+  ],
+  "Node.js": [
+    {"question": "How does Node.js handle concurrency? Explain the event loop.", "difficulty": "medium"},
+    {"question": "Design a REST API endpoint that streams large files efficiently.", "difficulty": "medium"}
+  ],
+  "Express": [
+    {"question": "How do you structure middleware in Express for authentication?", "difficulty": "medium"},
+    {"question": "How to handle errors centrally in an Express app?", "difficulty": "easy"}
+  ],
+  "Databases": [
+    {"question": "Compare relational vs document databases and when to use each.", "difficulty": "easy"},
+    {"question": "Write a SQL query to find the nth highest salary in a table.", "difficulty": "medium"}
+  ],
+  "SQL": [
+    {"question": "Normalize a schema from 1NF to 3NF — give an example.", "difficulty": "medium"},
+    {"question": "Explain transactions and isolation levels.", "difficulty": "medium"}
+  ],
+  "Algorithms": [
+    {"question": "Implement quicksort and explain average/worst case time complexity.", "difficulty": "medium"},
+    {"question": "Given an array, find the longest increasing subsequence.", "difficulty": "hard"}
+  ],
+  "Data Structures": [
+    {"question": "When would you use a trie vs a hash map?", "difficulty": "medium"},
+    {"question": "Implement LRU cache.", "difficulty": "hard"}
+  ],
+  "System Design": [
+    {"question": "Design a URL shortener (scale to 1M users).", "difficulty": "hard"},
+    {"question": "Design a notification service for mobile apps.", "difficulty": "hard"}
+  ],
+  "Testing": [
+    {"question": "How do you write unit tests for async functions?", "difficulty": "easy"},
+    {"question": "What are integration tests and how are they different from unit tests?", "difficulty": "easy"}
+  ],
+  "Docker": [
+    {"question": "How do you containerize a Node.js app? Show a basic Dockerfile.", "difficulty": "easy"}
+  ],
+  "Kubernetes": [
+    {"question": "Explain what a Deployment and a Service are in Kubernetes.", "difficulty": "medium"}
+  ],
+  "API Design": [
+    {"question": "Design REST vs GraphQL tradeoffs and when to choose each.", "difficulty": "medium"}
+  ]
+}
